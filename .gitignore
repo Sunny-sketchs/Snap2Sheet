@@ -1,0 +1,17 @@
+dockerfile
+# Secrets
+.env
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Excel/Data temp files
+~$*.xlsx

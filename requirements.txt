@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pytesseract
+pillow
+groq
+pandas
+openpyxl
+python-dotenv
+jinja2
